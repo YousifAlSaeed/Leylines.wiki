@@ -8,6 +8,7 @@ All the links we use while developing, in one place. Add new ones under the righ
 |---|---|
 | Live dev site (Render) | [leylines-dev.onrender.com](https://leylines-dev.onrender.com/) |
 | Database console (Neon) | [Neon project dashboard](https://console.neon.tech/app/projects/withered-shadow-48632225/branches/br-purple-tooth-b1ubal5c) |
+| Domain (Namecheap) | [namecheap.com](https://ap.www.namecheap.com/Domains/DomainControlPanel/leylines.live/domain/) |
 
 ## 🚀 Hosting & Deploy
 
