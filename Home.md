@@ -6,7 +6,8 @@ All the links we use while developing, in one place. Add new ones under the righ
 
 | What | Link |
 |---|---|
-| Live dev site (Render) | [leylines-dev.onrender.com](https://leylines-dev.onrender.com/) |
+| Live dev site (Render) | [leylines.live](https://leylines.live/) |
+| Deployment Dashboard (Render) | [dashboard.render.com](https://dashboard.render.com/) | Hosts the dev site |
 | Database console (Neon) | [Neon project dashboard](https://console.neon.tech/app/projects/withered-shadow-48632225/branches/br-purple-tooth-b1ubal5c) |
 | Domain (Namecheap) | [namecheap.com](https://ap.www.namecheap.com/Domains/DomainControlPanel/leylines.live/domain/) |
 
@@ -14,7 +15,6 @@ All the links we use while developing, in one place. Add new ones under the righ
 
 | Tool | Link | Notes |
 |---|---|---|
-| Render | [dashboard.render.com](https://dashboard.render.com/) | Hosts the dev site |
 | Netlify | [app.netlify.com](https://app.netlify.com/) | |
 | Vercel | [vercel.com](https://vercel.com/) | |
 
